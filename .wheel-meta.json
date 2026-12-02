@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1055,
+  "structure": "wheel",
+  "slug": "canberrahomeloanbroker-163",
+  "project": "mortgage-broker-canberra-checklist-88419b5babc8945a6323ae3c3b92",
+  "parent_t1_ref": "canberrahomeloanbroker-013",
+  "node_role": "buffer",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "mortgage broker canberra checklist",
+  "intended_url": "https://sitesau.github.io/canberrahomeloanbroker-163/",
+  "tier": "T2",
+  "writeback_nonce": "05a7ae4011acd5bc",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/canberrahomeloanbroker-013/mortgage-broker-canberra.html",
+      "anchor": "more on mortgage broker canberra",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
